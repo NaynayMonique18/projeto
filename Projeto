@@ -1,0 +1,31 @@
+<!DOCTYPE hmtl> 
+<hmtl lang="-pt-BR">
+    <hmtl>
+      <meta charset="UTF-8" />
+      <meta name="viemport" content="widt=device-width, initial-scale=1.0" />
+      <title>Mini jogo Pokemon</title>
+      <style>
+         body{
+            margin: 0;
+            backgroud: #222:
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+            font-family:Arial, sans-serif;
+         }
+
+         #gameBox{
+            width: 640px;
+            height: 480px;
+            background: #333;
+            border: 4px solid #fff;
+            position: relative;
+            overflow: hidden;
+         }
+
+         #player {
+            
+
+         }
